@@ -12,7 +12,7 @@
 
 改场景时先在本仓库的工作分支检验。按 data-scene 和 data-color 同时限定可见改动，避免覆盖所有主题。必要时在 profiles.json 的 legacyThemes 中给单一历史场景显式指定主题。此举是新的对照样稿，部分旧稿存在固定插画和字面色，需重新验证所有受影响元素。保留原始 visual 文件不动。
 
-执行 python3 -B tools/build.py，接着运行 python3 -B tools/build.py --check 与 python3 -B tools/check.py。检查示例里键盘定位、动作、章节色、阅读密度和图表。工具只检查来源、归档和生成一致性，不能替代实际页面验收。CHECKSUMS.sha256 记录首次发布文件，需要在确认改动后另行更新。
+执行 python3 -B tools/build.py，接着运行 python3 -B tools/build.py --check 与 python3 -B tools/check.py。检查示例里键盘定位、动作、章节色、阅读密度和图表。工具只检查来源、归档和生成一致性，不能替代实际页面验收。CHECKSUMS.sha256 记录当前发布文件，清单不含自身。初版清单可从提交 f5909e6 查看。只在核对实际变更后更新涉及的条目。
 
 ## 升级和回退
 
