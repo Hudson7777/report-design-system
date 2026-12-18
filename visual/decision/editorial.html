@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>工程选型 · 离线报告交付</title><style>body{margin:0}#paper{--ink:#202c2e;--sub:#4b5b5e;--accent:#075e55;--rule:#ccd7d4;--pale:#f2f6f4;--mono:"SF Mono",Menlo,Consolas,monospace;--serif:"Songti SC",STSong,"Noto Serif CJK SC",serif;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;overflow-anchor:none}
+#paper *{box-sizing:border-box}
+#paper :is(h1,h2,h3,p){margin:0}#paper :is(h1,h2,h3){line-height:1.38;letter-spacing:-.025em}
+#paper .sheet{width:min(92%,1200px);margin:auto;padding-bottom:36px}
+#paper .mast,#paper .tail,#paper nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+#paper .mast{padding:18px 0 14px;border-bottom:2px solid var(--ink)}
+#paper .mast strong{font-size:18px;letter-spacing:.01em}
+#paper .mast span,#paper .tail{color:var(--sub);font-size:14px}
+#paper a{color:var(--accent);text-underline-offset:4px}
+#paper a:hover,#paper summary:hover{text-decoration:underline;text-decoration-thickness:2px}
+#paper .hero{padding:26px 0 24px}
+#paper .hero small{font-size:15px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+#paper h1{font-size:clamp(32px,3.1vw,45px);margin:4px 0 12px;line-height:1.25}
+#paper .hero p{font-size:17px;line-height:1.7;max-width:47em;text-wrap:balance}
+#paper nav{padding:11px 17px;background:var(--pale);font-size:14px;border-bottom:1px solid var(--rule)}
+#paper nav a{text-decoration:none;font-weight:550}
+#paper nav a:hover{text-decoration:underline}
+#paper :is(section,footer){padding:27px 0;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+#paper h2{display:flex;align-items:baseline;gap:15px;font-size:24px;margin-bottom:14px}
+#paper h2 span{font:500 19px var(--mono);color:var(--accent)}
+#paper h3{font-size:18px;margin-bottom:7px}
+#paper .option{display:grid;grid-template-columns:1.05fr 3.6fr 1.1fr 1fr;gap:2.8%;align-items:center;border-bottom:1px solid var(--rule);padding:11px 18px}
+#paper .option>span:nth-child(3){text-align:right}
+#paper .option.label{font-size:14px;color:var(--sub);background:var(--pale);padding-block:8px}
+#paper .chart{display:grid;grid-template-columns:1fr 75px;align-items:center;gap:10px;height:27px}
+#paper .chart i{height:11px;background:#849c99}
+#paper .chart strong{text-align:right;font:550 17px var(--mono)}
+#paper .o1 :is(b,strong){color:var(--accent)}
+#paper .o1 .chart i{background:var(--accent)}
+#paper p.note{font-size:14px;color:var(--sub);margin:12px 0}
+#paper .terms,#paper .choice,#paper .checkline{display:grid;gap:24px;margin:21px 0 4px}
+#paper .terms{grid-template-columns:repeat(4,1fr)}
+#paper .terms p{font-size:15px;line-height:1.64;margin-top:4px}
+#paper .choice{grid-template-columns:repeat(3,1fr)}
+#paper .checkline{grid-template-columns:repeat(2,1fr)}
+#paper .checkline>div{background:var(--pale);padding:15px 20px}
+#paper .checkline strong{display:block;font:550 23px/1.5 var(--mono);margin:4px 0;color:var(--accent)}
+#paper :is(.terms,.choice)>div{border-top:2px solid var(--accent);padding-top:11px}
+#paper .scroll{overflow:auto;margin-top:18px}
+#paper table{width:100%;table-layout:auto;border-collapse:collapse;font:15px/1.6 -apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+#paper :is(th,td){padding:11px 13px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap;color:inherit;background:none;font-weight:450}
+#paper th:first-child{text-align:left;font-weight:580}
+#paper thead th{background:var(--pale);color:var(--sub);font-size:14px}
+#paper tbody td:last-child{color:var(--accent);font-weight:600}
+#paper details{margin:14px 0 3px}
+#paper summary{cursor:pointer;line-height:1.7;color:var(--accent);font-weight:550;font-size:15px;min-height:30px}
+#paper .reveal{border-left:3px solid var(--accent);background:var(--pale);padding:13px 20px;margin-top:7px;font-size:15px}
+#paper .reveal p+p{margin-top:8px}
+#paper .up{display:inline-block;margin-top:13px;font-size:14px}
+#paper .tail{padding-top:16px;border-top:1px solid var(--rule);margin-top:21px}
+#paper .sheet footer{border:0;color:var(--sub);font-size:15px}
+#paper footer h2{font-size:20px}
+#paper p{text-wrap:pretty}
+@media(max-width:1000px){#paper .terms{grid-template-columns:repeat(2,1fr)}#paper .sheet{width:94%}}
+@media(max-width:760px){#paper .option{grid-template-columns:1fr 1.6fr 1fr 1fr;padding:8px 5px;font-size:14px}#paper .chart{display:block;height:auto}#paper .chart i{display:block;height:4px}#paper .chart strong{font-size:14px}#paper .choice,#paper .checkline{grid-template-columns:1fr}}
+@media print{#paper .sheet{width:100%}#paper nav,#paper .up{display:none}#paper .checkline,#paper .figure,#paper tr{break-inside:avoid}#paper *{print-color-adjust:exact}}
+
+
+#paper{--ink:#172c43;--sub:#4a5861;--accent:#90421e;--pale:#f5efe4;--rule:#d6cfbf;background:#fffcf5}
+#paper .sheet{width:min(91%,1170px)}
+#paper .mast{padding-bottom:14px;border-bottom:2px solid #1b3544}
+#paper .mast strong{font-size:18px;letter-spacing:.07em}
+#paper .hero{position:relative;isolation:isolate;display:flex;align-items:center;background:#f6efdf;padding:22px 3%;min-height:230px}
+#paper .lead{width:57%}
+#paper .art{width:42%;height:100%;position:absolute;right:1%;top:0}
+#paper h1{font-size:clamp(32px,3.4vw,49px);font-weight:650;margin-top:7px;letter-spacing:-.05em}
+#paper .hero p{font-size:17px;text-wrap:pretty;line-height:1.7}
+#paper nav{background:transparent;padding-inline:0}
+#paper section{padding-block:28px 24px}
+#paper h2{font-weight:650;font-size:25px;margin-bottom:17px}
+#paper h2 span{font:italic 29px/1.2 Georgia,serif}
+#paper .figure{border-top:1.5px solid var(--ink)}
+#paper .option{padding-block:10px;padding-inline:9px;gap:3%}
+#paper .option.label{background:#faf5eb}
+#paper .chart strong{font:500 18px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;font-variant-numeric:tabular-nums}
+#paper .chart i{background:#587487;height:9px}#paper .o1 .chart i{background:#b44d28}
+#paper .terms{grid-template-columns:1fr 1fr;gap:13px 4.8%}
+#paper .terms>div{border-top:1px solid var(--rule);display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:baseline}
+#paper .terms p{margin-top:0;font-size:16px;line-height:1.78}
+#paper .terms b{font-weight:580;color:#833819}
+#paper #sec2>p:not(.note),#paper #sec3>p,#paper footer>p{max-width:42em;font-size:17px;line-height:1.72}
+#paper table{font-size:16px}
+#paper .checkline{border-block:1px solid var(--rule);gap:28px}
+#paper .checkline>div{background:transparent;padding:18px 0}
+#paper .checkline>div:last-child{padding-left:28px;border-left:1px solid var(--rule)}
+#paper .checkline strong{font:500 32px/1.3 Georgia;color:#213f4d}
+#paper .checkline>div:last-child strong{color:var(--accent)}
+#paper .choice{gap:4%;margin-top:22px}
+#paper .choice h3{font-size:18px;line-height:1.48;color:#843a1a}#paper .choice p{line-height:1.8}
+#paper #sources{font-size:15px}
+@media(max-width:900px){#paper .terms{grid-template-columns:1fr}#paper .hero p{font-size:15px}#paper .hero{min-height:191px}}
+
+</style></head><body><main id="paper"><div class="sheet" id="cover"><div class="mast"><strong>工程选型记录</strong><span>2026.12.17　 /　 本机实测　 /　 4 份 HTML</span></div><div class="hero"><svg class="art" viewBox="0 0 600 264" preserveAspectRatio="xMidYMid meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="ink" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(28)"><path d="M0 0V4" stroke="#273c56" stroke-width="1" opacity=".5"/></pattern><pattern id="dotted" patternUnits="userSpaceOnUse" width="5" height="5"><circle cx="2.5" cy="2.5" r="1" fill="#9f4b24" opacity=".5"/></pattern><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#7ebab2"/><stop offset="1" stop-color="#366778"/></linearGradient></defs><ellipse fill="#dccbad" opacity=".54" cx="322" cy="232" rx="256" ry="15"/><path d="M27 219 237 178 510 193 558 224 283 247Z" fill="#bec3ac"/><path d="M27 219 237 178 510 193 558 224 283 247Z" fill="url(#ink)"/><g transform="translate(49,9)"><path d="M65 202 32 54Q30 47 36 47H138L164 62H430L465 203Z" fill="#27526a"/><path d="M64 211 31 66H409L460 203Z" fill="#142f47"/><g transform="rotate(-9 214 135)"><path d="M76 52H295V205H76Z" stroke="#2b5264" stroke-width="2" fill="#e5eee4"/><path d="M91 66H171V76H91Z M91 88H225V91H91Z M91 96H226V99H91Z M91 104H178V107H91Z" fill="#598580"/><path d="M91 119H183V180H91Z" fill="#509286"/></g><g transform="rotate(5 291 131)"><path d="M132 25H371V206H132Z" fill="#efe8d2" stroke="#234259" stroke-width="2"/><path d="M146 41H272V51H146Z M146 60H325V63H146Z" fill="#356074"/></g><g transform="rotate(-4 309 125)"><path d="M192 8H379L411 41V196H192Z" fill="#fffdf3" stroke="#233d52" stroke-width="2"/><path d="M379 8V41H411" fill="#d7e3dd" stroke="#233d52" stroke-width="2"/><path d="M207 23H270V30H207Z M207 38H344V41H207Z" fill="#214657"/><path d="M207 51H395V145H207Z" fill="#afd6d2"/><circle cx="337" cy="83" r="24" fill="#f45d32"/><path d="M207 95 249 74 307 104 360 91 395 77V145H207Z" fill="#668a89"/><path d="M207 83 269 107 309 100 383 116 395 110V145H207Z" fill="#2c566a"/><path d="M207 83 269 107 309 100 383 116 395 110V145H207Z" fill="url(#ink)"/><path d="M207 112H395V145H207Z" fill="url(#sea)"/><path stroke="#f8dbaa" stroke-width="2" d="M319 114h38m-43 4h22m-12 4h34m-22 4h26"/><path d="M254 57q7 -1 11 5 3 -6 10 -6M285 64q5 -1 8 3 3 -5 8 -4" stroke="#243d54" stroke-width="2" fill="none"/></g><path d="M51 218 91 118H184L202 132H505L456 224 61 227Z" fill="#9e401f"/><path d="M51 218 91 118H184L202 132H489L446 215 62 226Q51 226 51 218Z" fill="#e96738"/><path d="M220 132H489L446 215 369 217Z" fill="url(#dotted)"/><path d="M62 226 446 215 489 132 444 220Z" fill="#ffb46e"/><path d="M120 153H203L187 190H104Z" fill="#fcf0d0"/><path d="M126 163H188M121 172H174" stroke="#243c54" stroke-width="3"/><circle cx="424" cy="169" r="26" fill="#fcf0d0"/><path d="m410 168 9 10 19 -21" fill="none" stroke="#184453" stroke-width="5"/></g></svg><div class="lead"><small>离线报告交付</small><h1>四份报告，先原样打包</h1><p>四份自含 HTML 压成 ZIP 后，体积从 29.63&nbsp;MiB 降到 20.46&nbsp;MiB。共享图片能再省 5.68%，但单独拿走一页会缺图。</p></div></div>
+<nav aria-label="报告目录"><a href="#sec1">01　交付方式</a><a href="#sec2">02　样本差异</a><a href="#sec3">03　丢图风险</a><a href="#sec4">04　使用条件</a><a href="#sources">材料与口径</a></nav><section id="sec1"><h2><span>01</span>多省的空间，换来了什么</h2><div class="figure"><div class="option label"><b>交付方式</b><span>交付体积 · MiB</span><span>展开后文件</span><span>单页带走</span></div><div class="option o0"><b>四份原件</b><div class="chart" style="--length:100.00000%"><i aria-hidden="true" style="width:100.00000%"></i><strong>29.63</strong></div><span>4 个</span><span>可以</span></div><div class="option o1"><b>原样打包</b><div class="chart" style="--length:69.06762%"><i aria-hidden="true" style="width:69.06762%"></i><strong>20.46</strong></div><span>4 个</span><span>可以</span></div><div class="option o2"><b>逐份拆图</b><div class="chart" style="--length:68.52008%"><i aria-hidden="true" style="width:68.52008%"></i><strong>20.30</strong></div><span>133 个</span><span>需带图片</span></div><div class="option o3"><b>共享图片</b><div class="chart" style="--length:65.14456%"><i aria-hidden="true" style="width:65.14456%"></i><strong>19.30</strong></div><span>124 个</span><span>需带图片</span></div></div><p class="note">四份原件按文件大小求和。其余三种计算 ZIP 字节数。1 MiB = 1,048,576 字节。横条从 0 起，共用原件总量作上限。</p><div class="terms"><div><b>四份原件</b><p>不压缩，分别发送四个自含文件。</p></div><div><b>原样打包</b><p>四个 HTML 内容不变，接收方解压后可单独取走任一份。</p></div><div><b>逐份拆图</b><p>把 129 处 JPEG 引用移到图片目录，每次引用各存一份。</p></div><div><b>共享图片</b><p>按图片原始字节去重，只保留 120 个文件，四个 HTML 共同引用。</p></div></div><a class="up" href="#cover">回到结论 ↑</a></section><section id="sec2"><h2><span>02</span>同一套做法，换一批文件还值吗</h2><p>单看前三份复盘，共享图片比原样打包小 <b>24.41%</b>。加上没有重复图的大样本库，省下的绝对字节仍有增加，占比却降至 <b>5.68%</b>。</p>
+ <div class="scroll"><table><thead><tr><th>样本范围</th><th>图片引用 / 唯一图</th><th>原样 ZIP</th><th>逐份拆图</th><th>共享图片</th><th>相对原样节省</th></tr></thead><tbody><tr><th scope="row">全套四份</th><td>129 / 120</td><td>20.46</td><td>20.30</td><td>19.30</td><td>5.68%</td></tr><tr><th scope="row">前三份复盘</th><td>33 / 24</td><td>4.27</td><td>4.23</td><td>3.23</td><td>24.41%</td></tr><tr><th scope="row">只发样本库</th><td>96 / 96</td><td>16.19</td><td>16.07</td><td>16.07</td><td>0.74%</td></tr></tbody></table></div>
+ <p class="note">体积单位为 MiB。百分比按未取整字节计算。只发样本库时，逐份拆图与共享图片大小相同，0.74% 是存放形式改变的差异，去重收益为零。</p>
+ <details><summary>核对字节数和计算方法</summary><div class="reveal"><p>相对节省 =（原样 ZIP 字节数 − 共享图片 ZIP 字节数）÷ 原样 ZIP 字节数。先拆图、再去重，分别核算。</p><p><b>全套四份</b>　原件 31,068,420　原样 ZIP 21,458,217　逐份拆图 21,288,106　共享图片 20,239,385 字节。</p><p><b>前三份复盘</b>　原件 6,867,799　原样 ZIP 4,479,519　逐份拆图 4,434,989　共享图片 3,386,270 字节。</p><p><b>只发样本库</b>　原件 24,200,621　原样 ZIP 16,978,720　逐份拆图 16,853,130　共享图片 16,853,130 字节。</p><p>全套中，仅拆图省 170,111 字节，在此基础上去重再省 1,048,721 字节。比较包含 ZIP 内部目录和文件名的开销。</p></div></details><a class="up" href="#cover">回到结论 ↑</a></section><section id="sec3"><h2><span>03</span>一张图丢失，会影响几份报告</h2><p>共享目录里有 9 张图片被重复引用。选其中一张，让两份使用它的报告在校验时都找不到它。其余文件保持不变。</p>
+ <div class="checkline"><div><b>原路径可用</b><strong>129 / 129</strong><p>Chrome 和 WebKit 各解码成功 129 次。四份报告分别有 8、18、7、96 处引用。</p></div><div><b>模拟一张共享图缺失</b><strong>127 / 129</strong><p>两种浏览器都在前两份报告各丢失一处。其余两份不受影响。</p></div></div>
+ <details><summary>查看验证边界与反例</summary><div class="reveal"><p>在临时副本里逐个读取引用。负例将一张共用图片的解码请求指向不存在的本地路径，没有删除文件。检查的是图片能否解码，不代表已验证整页交互、客户设备、下载速度或实际发送成功。</p><p>三个范围、三种打包法共 9 个 ZIP 都做了解包校验。重新内嵌图片后，HTML 可逐字节还原。若只复制抽图后的 HTML，接收方拿不到相对路径指向的图片。</p></div></details><a class="up" href="#cover">回到结论 ↑</a></section><section id="sec4"><h2><span>04</span>按交付条件选方案</h2><div class="choice"><div><h3>要单独转发其中一份</h3><p>保留自含 HTML。一次交付多份时优先原样 ZIP，解压后各份可独立打开。</p></div><div><h3>整套必须小于 20 MiB</h3><p>假设要求一个包、必须含四份且能保留目录，三种 ZIP 中只有共享图片的 19.30 MiB 满足条件。先检查图片路径，再交付。</p></div><div><h3>只收一个包，又要拆出单页</h3><p>若同时要求小于 20 MiB、四份都在且每页独立，当前三种 ZIP 都不满足。应先协商放宽限制或允许分发多个包。</p></div></div>
+ <p class="note">20 MiB 是选型练习的假设上限。实际交付时按对方的计量口径和接收方式重新判断。</p><a class="up" href="#cover">回到结论 ↑</a></section><footer id="sources"><h2>材料与口径</h2><p>选取四份含内嵌 JPEG 的本机研究报告。样本来自同一研究，前三份涉及相同作品，第四份是独立样本库。未修改原图、原报告或发布流程。</p>
+ <details><summary>查看四份来源与复核方式</summary><div class="reveal"><p>01　111项界面反馈复盘.html　·　1,203,062 字节，8 处图片引用</p><p>02　111项选择与设计偏好.html　·　3,890,841 字节，18 处图片引用</p><p>03　第二轮反馈复盘-17项选择.html　·　1,773,896 字节，7 处图片引用</p><p>04　96件视觉样本与来源.html　·　24,200,621 字节，96 处图片引用</p><p>Python 标准库 ZIP，DEFLATE 等级 6，zlib 1.2.12。图片按解码后的原始文件字节计算 SHA-256，完全相同才复用。压缩时固定顺序和时间戳。少量差异来自相对路径与封装方式。</p><p>复核时用未舍入字节判断限额。前三份与全部四份存在包含关系，不应把三行当作三次独立抽样。实际收益还取决于图片占比与重复率。</p></div></details><div class="tail"><span>工程选型记录　 /　 只读实验</span><a href="#cover">回页首 ↑</a></div></footer></div></main><script>function enableReport(root){
+ const go=id=>{const n=root.querySelector('#'+id);if(!n)return;
+ if(root.closest('#trial')){
+  if(id==='cover')root.scrollTop=0;
+  else root.scrollTop+=n.getBoundingClientRect().top-root.getBoundingClientRect().top-18
+ }else n.scrollIntoView({block:'start'})
+ };
+ root.onclick=e=>{let a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.hash.slice(1))}};
+ return go
+}
+if(!document.getElementById('trial'))enableReport(document.getElementById('paper'));
+</script></body></html>

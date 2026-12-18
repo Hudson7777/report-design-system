@@ -1,0 +1,32 @@
+{
+  "adapter": "1",
+  "layouts": {
+    "weekly-w49": "visual/weekly-v01/W49-分章配色样张.html",
+    "weekly-aligned": "visual/weekly/aligned.html",
+    "weekly-precision": "visual/weekly/precision.html",
+    "weekly-editorial": "visual/weekly/editorial.html",
+    "decision-aligned": "visual/decision/aligned.html",
+    "decision-precision": "visual/decision/precision.html",
+    "decision-editorial": "visual/decision/editorial.html"
+  },
+  "legacyThemes": {
+    "weekly-w49": null,
+    "weekly-aligned": null,
+    "weekly-precision": null,
+    "weekly-editorial": null,
+    "decision-aligned": null,
+    "decision-precision": null,
+    "decision-editorial": null
+  },
+  "roles": {
+    "ink": "ink",
+    "sub": "sub",
+    "muted": "sub",
+    "pale": "hoverRow",
+    "rule": "line",
+    "line": "line",
+    "accent": "action",
+    "brand": "mark",
+    "track": "track"
+  }
+}

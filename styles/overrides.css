@@ -1,0 +1,4 @@
+/* Local presentation layer. Intentionally empty.
+   Use [data-scene="daily"][data-color="C12"] { --cc-series: ... } in a reviewed branch.
+   Use [data-scene="weekly-aligned"] #paper { --brand: ... } for a legacy-only exception.
+   Never edit the pinned color archive. */

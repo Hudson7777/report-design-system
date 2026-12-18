@@ -1,0 +1,403 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>工程选型 · 离线报告交付</title><style>/* 1.0-rc.1 · generated from palette.json */
+[data-color="C07"] {
+  --cc-accent1: #FBF3EB;
+  --cc-accent10: #4A190C;
+  --cc-accent2: #EED5C9;
+  --cc-accent3: #E0B6A7;
+  --cc-accent4: #D19986;
+  --cc-accent5: #C17B66;
+  --cc-accent6: #B15E46;
+  --cc-accent7: #9F3F25;
+  --cc-accent8: #81321C;
+  --cc-accent9: #652514;
+  --cc-action: #00539A;
+  --cc-barStrong: #46647D;
+  --cc-cat1: #46647D;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #697785;
+  --cc-deck: #2D3F52;
+  --cc-denseInk: #000000;
+  --cc-disabled: #E9E8E5;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #FFFCF5;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #4C5C6C;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #172C43;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #F5F4EF;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #172C43;
+  --cc-key: #963D1F;
+  --cc-line: #CED0D0;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #F6ECDB;
+  --cc-mastAction: #172C43;
+  --cc-neutral1: #FFFCF5;
+  --cc-neutral10: #172C43;
+  --cc-neutral2: #F3F2EC;
+  --cc-neutral3: #E5E5E2;
+  --cc-neutral4: #CDD0D0;
+  --cc-neutral5: #AEB4B9;
+  --cc-neutral6: #8E98A1;
+  --cc-neutral7: #75818E;
+  --cc-neutral8: #4C5C6C;
+  --cc-neutral9: #2F4256;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #4C5C6C;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #172C43;
+  --cc-onDiv3: #172C43;
+  --cc-onDiv4: #172C43;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #F6ECDB;
+  --cc-onSeq1: #172C43;
+  --cc-onSeq2: #172C43;
+  --cc-onSeq3: #172C43;
+  --cc-onSeq4: #172C43;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #275477;
+  --cc-page: #FFFCF5;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #F3F2EC;
+  --cc-primary10: #060F1B;
+  --cc-primary2: #CACECE;
+  --cc-primary3: #A3ABB1;
+  --cc-primary4: #7D8994;
+  --cc-primary5: #596878;
+  --cc-primary6: #37495D;
+  --cc-primary7: #172C43;
+  --cc-primary8: #112235;
+  --cc-primary9: #0B1828;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #172C43;
+  --cc-ribbon2: #386678;
+  --cc-ribbon3: #DCBF90;
+  --cc-ribbon4: #A34528;
+  --cc-selected: #E9EBE9;
+  --cc-selection: #00539A;
+  --cc-seq1: #FFFCF5;
+  --cc-seq2: #D8DAD9;
+  --cc-seq3: #B0B8BC;
+  --cc-seq4: #8996A0;
+  --cc-seq5: #627484;
+  --cc-series: #627484;
+  --cc-sub: #4C5C6C;
+  --cc-surface: #FFFFFF;
+  --cc-track: #EAE9E5;
+  --cc-trend: #627484;
+  --cc-trendStrong: #46647D;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+[data-color="C12"] {
+  --cc-accent1: #F4EFF0;
+  --cc-accent10: #5A0B12;
+  --cc-accent2: #F0D0CF;
+  --cc-accent3: #EAB1AE;
+  --cc-accent4: #E2928F;
+  --cc-accent5: #D8726F;
+  --cc-accent6: #CC5051;
+  --cc-accent7: #BF2431;
+  --cc-accent8: #9C1B26;
+  --cc-accent9: #7A131C;
+  --cc-action: #00539A;
+  --cc-barStrong: #53607F;
+  --cc-cat1: #53607F;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #687485;
+  --cc-deck: #EAEAED;
+  --cc-denseInk: #000000;
+  --cc-disabled: #E0E5E8;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #F5F8F9;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #4E596C;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #FFFFFF;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #EAEEF1;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #1C2A42;
+  --cc-key: #FF796C;
+  --cc-line: #C7CDD3;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #29314F;
+  --cc-mastAction: #FFFFFF;
+  --cc-neutral1: #F5F8F9;
+  --cc-neutral10: #1C2A42;
+  --cc-neutral2: #EAEEF0;
+  --cc-neutral3: #DDE1E5;
+  --cc-neutral4: #C6CCD3;
+  --cc-neutral5: #A9B0BB;
+  --cc-neutral6: #8B95A2;
+  --cc-neutral7: #737E8E;
+  --cc-neutral8: #4E596C;
+  --cc-neutral9: #323F55;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #4E596C;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #1C2A42;
+  --cc-onDiv3: #1C2A42;
+  --cc-onDiv4: #1C2A42;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #29314F;
+  --cc-onSeq1: #1C2A42;
+  --cc-onSeq2: #1C2A42;
+  --cc-onSeq3: #1C2A42;
+  --cc-onSeq4: #1C2A42;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #253254;
+  --cc-page: #F5F8F9;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #EBEEF1;
+  --cc-primary10: #0E1221;
+  --cc-primary2: #C7CCD4;
+  --cc-primary3: #A4AAB8;
+  --cc-primary4: #838A9D;
+  --cc-primary5: #636B82;
+  --cc-primary6: #454D68;
+  --cc-primary7: #29314F;
+  --cc-primary8: #20263F;
+  --cc-primary9: #161C30;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #263456;
+  --cc-ribbon2: #C12130;
+  --cc-ribbon3: #EF3737;
+  --cc-ribbon4: #FF6C5A;
+  --cc-selected: #DFE3E8;
+  --cc-selection: #00539A;
+  --cc-seq1: #F5F8F9;
+  --cc-seq2: #D2D6DC;
+  --cc-seq3: #AFB4BF;
+  --cc-seq4: #96A5BB;
+  --cc-seq5: #455470;
+  --cc-series: #697185;
+  --cc-sub: #4E596C;
+  --cc-surface: #FFFFFF;
+  --cc-track: #E1E5E9;
+  --cc-trend: #697185;
+  --cc-trendStrong: #53607F;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+[data-color="C15"] {
+  --cc-accent1: #FBF1EA;
+  --cc-accent10: #440D1E;
+  --cc-accent2: #ECCFCD;
+  --cc-accent3: #DDAEB1;
+  --cc-accent4: #CC8E95;
+  --cc-accent5: #BB6D7B;
+  --cc-accent6: #A84C61;
+  --cc-accent7: #942849;
+  --cc-accent8: #781F3A;
+  --cc-accent9: #5D162C;
+  --cc-action: #00539A;
+  --cc-barStrong: #74556C;
+  --cc-cat1: #74556C;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #816D6D;
+  --cc-deck: #F1E0D4;
+  --cc-denseInk: #000000;
+  --cc-disabled: #EDE6DE;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #FFFBF2;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #665254;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #FFF6E6;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #F6F1EA;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #382025;
+  --cc-key: #F4D2A3;
+  --cc-line: #D5CDC7;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #711D32;
+  --cc-mastAction: #FFF6E6;
+  --cc-neutral1: #FFFBF2;
+  --cc-neutral10: #382025;
+  --cc-neutral2: #F5F0E8;
+  --cc-neutral3: #E9E2DB;
+  --cc-neutral4: #D5CCC6;
+  --cc-neutral5: #BBAEAA;
+  --cc-neutral6: #A0908E;
+  --cc-neutral7: #8A7878;
+  --cc-neutral8: #665254;
+  --cc-neutral9: #4D363A;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #665254;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #382025;
+  --cc-onDiv3: #382025;
+  --cc-onDiv4: #382025;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #711D32;
+  --cc-onSeq1: #382025;
+  --cc-onSeq2: #382025;
+  --cc-onSeq3: #382025;
+  --cc-onSeq4: #382025;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #4B3545;
+  --cc-page: #FFFBF2;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #F9F0E8;
+  --cc-primary10: #320812;
+  --cc-primary2: #E4CBC7;
+  --cc-primary3: #CEA8A7;
+  --cc-primary4: #B88587;
+  --cc-primary5: #A16369;
+  --cc-primary6: #89414D;
+  --cc-primary7: #711D32;
+  --cc-primary8: #5B1627;
+  --cc-primary9: #460F1C;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #4D1831;
+  --cc-ribbon2: #922947;
+  --cc-ribbon3: #D49173;
+  --cc-ribbon4: #EFD3A8;
+  --cc-selected: #EDE6E0;
+  --cc-selection: #00539A;
+  --cc-seq1: #FFFBF2;
+  --cc-seq2: #DFD7D4;
+  --cc-seq3: #BFB2B6;
+  --cc-seq4: #9F8E97;
+  --cc-seq5: #7F6A79;
+  --cc-series: #7F6A79;
+  --cc-sub: #665254;
+  --cc-surface: #FFFFFF;
+  --cc-track: #EDE7E0;
+  --cc-trend: #7F6A79;
+  --cc-trendStrong: #74556C;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+
+body{margin:0}#paper{--ink:var(--cc-ink,#202c2e);--sub:var(--cc-sub,#4b5b5e);--accent:var(--cc-action,#075e55);--rule:var(--cc-line,#ccd7d4);--pale:var(--cc-hoverRow,#f2f6f4);--mono:"SF Mono",Menlo,Consolas,monospace;--serif:"Songti SC",STSong,"Noto Serif CJK SC",serif;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;overflow-anchor:none}
+#paper *{box-sizing:border-box}
+#paper :is(h1,h2,h3,p){margin:0}#paper :is(h1,h2,h3){line-height:1.38;letter-spacing:-.025em}
+#paper .sheet{width:min(92%,1200px);margin:auto;padding-bottom:36px}
+#paper .mast,#paper .tail,#paper nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+#paper .mast{padding:18px 0 14px;border-bottom:2px solid var(--ink)}
+#paper .mast strong{font-size:18px;letter-spacing:.01em}
+#paper .mast span,#paper .tail{color:var(--sub);font-size:14px}
+#paper a{color:var(--accent);text-underline-offset:4px}
+#paper a:hover,#paper summary:hover{text-decoration:underline;text-decoration-thickness:2px}
+#paper .hero{padding:26px 0 24px}
+#paper .hero small{font-size:15px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+#paper h1{font-size:clamp(32px,3.1vw,45px);margin:4px 0 12px;line-height:1.25}
+#paper .hero p{font-size:17px;line-height:1.7;max-width:47em;text-wrap:balance}
+#paper nav{padding:11px 17px;background:var(--pale);font-size:14px;border-bottom:1px solid var(--rule)}
+#paper nav a{text-decoration:none;font-weight:550}
+#paper nav a:hover{text-decoration:underline}
+#paper :is(section,footer){padding:27px 0;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+#paper h2{display:flex;align-items:baseline;gap:15px;font-size:24px;margin-bottom:14px}
+#paper h2 span{font:500 19px var(--mono);color:var(--accent)}
+#paper h3{font-size:18px;margin-bottom:7px}
+#paper .option{display:grid;grid-template-columns:1.05fr 3.6fr 1.1fr 1fr;gap:2.8%;align-items:center;border-bottom:1px solid var(--rule);padding:11px 18px}
+#paper .option>span:nth-child(3){text-align:right}
+#paper .option.label{font-size:14px;color:var(--sub);background:var(--pale);padding-block:8px}
+#paper .chart{display:grid;grid-template-columns:1fr 75px;align-items:center;gap:10px;height:27px}
+#paper .chart i{height:11px;background:#849c99}
+#paper .chart strong{text-align:right;font:550 17px var(--mono)}
+#paper .o1 :is(b,strong){color:var(--accent)}
+#paper .o1 .chart i{background:var(--accent)}
+#paper p.note{font-size:14px;color:var(--sub);margin:12px 0}
+#paper .terms,#paper .choice,#paper .checkline{display:grid;gap:24px;margin:21px 0 4px}
+#paper .terms{grid-template-columns:repeat(4,1fr)}
+#paper .terms p{font-size:15px;line-height:1.64;margin-top:4px}
+#paper .choice{grid-template-columns:repeat(3,1fr)}
+#paper .checkline{grid-template-columns:repeat(2,1fr)}
+#paper .checkline>div{background:var(--pale);padding:15px 20px}
+#paper .checkline strong{display:block;font:550 23px/1.5 var(--mono);margin:4px 0;color:var(--accent)}
+#paper :is(.terms,.choice)>div{border-top:2px solid var(--accent);padding-top:11px}
+#paper .scroll{overflow:auto;margin-top:18px}
+#paper table{width:100%;table-layout:auto;border-collapse:collapse;font:15px/1.6 -apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+#paper :is(th,td){padding:11px 13px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap;color:inherit;background:none;font-weight:450}
+#paper th:first-child{text-align:left;font-weight:580}
+#paper thead th{background:var(--pale);color:var(--sub);font-size:14px}
+#paper tbody td:last-child{color:var(--accent);font-weight:600}
+#paper details{margin:14px 0 3px}
+#paper summary{cursor:pointer;line-height:1.7;color:var(--accent);font-weight:550;font-size:15px;min-height:30px}
+#paper .reveal{border-left:3px solid var(--accent);background:var(--pale);padding:13px 20px;margin-top:7px;font-size:15px}
+#paper .reveal p+p{margin-top:8px}
+#paper .up{display:inline-block;margin-top:13px;font-size:14px}
+#paper .tail{padding-top:16px;border-top:1px solid var(--rule);margin-top:21px}
+#paper .sheet footer{border:0;color:var(--sub);font-size:15px}
+#paper footer h2{font-size:20px}
+#paper p{text-wrap:pretty}
+@media(max-width:1000px){#paper .terms{grid-template-columns:repeat(2,1fr)}#paper .sheet{width:94%}}
+@media(max-width:760px){#paper .option{grid-template-columns:1fr 1.6fr 1fr 1fr;padding:8px 5px;font-size:14px}#paper .chart{display:block;height:auto}#paper .chart i{display:block;height:4px}#paper .chart strong{font-size:14px}#paper .choice,#paper .checkline{grid-template-columns:1fr}}
+@media print{#paper .sheet{width:100%}#paper nav,#paper .up{display:none}#paper .checkline,#paper .figure,#paper tr{break-inside:avoid}#paper *{print-color-adjust:exact}}
+
+
+
+/* Local presentation layer. Intentionally empty.
+   Use [data-scene="daily"][data-color="C12"] { --cc-series: ... } in a reviewed branch.
+   Use [data-scene="weekly-aligned"] #paper { --brand: ... } for a legacy-only exception.
+   Never edit the pinned color archive. */
+</style></head><body data-scene="decision-aligned"><main id="paper"><div class="sheet" id="cover"><div class="mast"><strong>工程选型记录</strong><span>2026.12.17　 /　 本机实测　 /　 4 份 HTML</span></div><div class="hero"><div class="lead"><small>离线报告交付</small><h1>四份报告，先原样打包</h1><p>四份自含 HTML 压成 ZIP 后，体积从 29.63&nbsp;MiB 降到 20.46&nbsp;MiB。共享图片能再省 5.68%，但单独拿走一页会缺图。</p></div></div>
+<nav aria-label="报告目录"><a href="#sec1">01　交付方式</a><a href="#sec2">02　样本差异</a><a href="#sec3">03　丢图风险</a><a href="#sec4">04　使用条件</a><a href="#sources">材料与口径</a></nav><section id="sec1"><h2><span>01</span>多省的空间，换来了什么</h2><div class="figure"><div class="option label"><b>交付方式</b><span>交付体积 · MiB</span><span>展开后文件</span><span>单页带走</span></div><div class="option o0"><b>四份原件</b><div class="chart" style="--length:100.00000%"><i aria-hidden="true" style="width:100.00000%"></i><strong>29.63</strong></div><span>4 个</span><span>可以</span></div><div class="option o1"><b>原样打包</b><div class="chart" style="--length:69.06762%"><i aria-hidden="true" style="width:69.06762%"></i><strong>20.46</strong></div><span>4 个</span><span>可以</span></div><div class="option o2"><b>逐份拆图</b><div class="chart" style="--length:68.52008%"><i aria-hidden="true" style="width:68.52008%"></i><strong>20.30</strong></div><span>133 个</span><span>需带图片</span></div><div class="option o3"><b>共享图片</b><div class="chart" style="--length:65.14456%"><i aria-hidden="true" style="width:65.14456%"></i><strong>19.30</strong></div><span>124 个</span><span>需带图片</span></div></div><p class="note">四份原件按文件大小求和。其余三种计算 ZIP 字节数。1 MiB = 1,048,576 字节。横条从 0 起，共用原件总量作上限。</p><div class="terms"><div><b>四份原件</b><p>不压缩，分别发送四个自含文件。</p></div><div><b>原样打包</b><p>四个 HTML 内容不变，接收方解压后可单独取走任一份。</p></div><div><b>逐份拆图</b><p>把 129 处 JPEG 引用移到图片目录，每次引用各存一份。</p></div><div><b>共享图片</b><p>按图片原始字节去重，只保留 120 个文件，四个 HTML 共同引用。</p></div></div><a class="up" href="#cover">回到结论 ↑</a></section><section id="sec2"><h2><span>02</span>同一套做法，换一批文件还值吗</h2><p>单看前三份复盘，共享图片比原样打包小 <b>24.41%</b>。加上没有重复图的大样本库，省下的绝对字节仍有增加，占比却降至 <b>5.68%</b>。</p>
+ <div class="scroll"><table><thead><tr><th>样本范围</th><th>图片引用 / 唯一图</th><th>原样 ZIP</th><th>逐份拆图</th><th>共享图片</th><th>相对原样节省</th></tr></thead><tbody><tr><th scope="row">全套四份</th><td>129 / 120</td><td>20.46</td><td>20.30</td><td>19.30</td><td>5.68%</td></tr><tr><th scope="row">前三份复盘</th><td>33 / 24</td><td>4.27</td><td>4.23</td><td>3.23</td><td>24.41%</td></tr><tr><th scope="row">只发样本库</th><td>96 / 96</td><td>16.19</td><td>16.07</td><td>16.07</td><td>0.74%</td></tr></tbody></table></div>
+ <p class="note">体积单位为 MiB。百分比按未取整字节计算。只发样本库时，逐份拆图与共享图片大小相同，0.74% 是存放形式改变的差异，去重收益为零。</p>
+ <details><summary>核对字节数和计算方法</summary><div class="reveal"><p>相对节省 =（原样 ZIP 字节数 − 共享图片 ZIP 字节数）÷ 原样 ZIP 字节数。先拆图、再去重，分别核算。</p><p><b>全套四份</b>　原件 31,068,420　原样 ZIP 21,458,217　逐份拆图 21,288,106　共享图片 20,239,385 字节。</p><p><b>前三份复盘</b>　原件 6,867,799　原样 ZIP 4,479,519　逐份拆图 4,434,989　共享图片 3,386,270 字节。</p><p><b>只发样本库</b>　原件 24,200,621　原样 ZIP 16,978,720　逐份拆图 16,853,130　共享图片 16,853,130 字节。</p><p>全套中，仅拆图省 170,111 字节，在此基础上去重再省 1,048,721 字节。比较包含 ZIP 内部目录和文件名的开销。</p></div></details><a class="up" href="#cover">回到结论 ↑</a></section><section id="sec3"><h2><span>03</span>一张图丢失，会影响几份报告</h2><p>共享目录里有 9 张图片被重复引用。选其中一张，让两份使用它的报告在校验时都找不到它。其余文件保持不变。</p>
+ <div class="checkline"><div><b>原路径可用</b><strong>129 / 129</strong><p>Chrome 和 WebKit 各解码成功 129 次。四份报告分别有 8、18、7、96 处引用。</p></div><div><b>模拟一张共享图缺失</b><strong>127 / 129</strong><p>两种浏览器都在前两份报告各丢失一处。其余两份不受影响。</p></div></div>
+ <details><summary>查看验证边界与反例</summary><div class="reveal"><p>在临时副本里逐个读取引用。负例将一张共用图片的解码请求指向不存在的本地路径，没有删除文件。检查的是图片能否解码，不代表已验证整页交互、客户设备、下载速度或实际发送成功。</p><p>三个范围、三种打包法共 9 个 ZIP 都做了解包校验。重新内嵌图片后，HTML 可逐字节还原。若只复制抽图后的 HTML，接收方拿不到相对路径指向的图片。</p></div></details><a class="up" href="#cover">回到结论 ↑</a></section><section id="sec4"><h2><span>04</span>按交付条件选方案</h2><div class="choice"><div><h3>要单独转发其中一份</h3><p>保留自含 HTML。一次交付多份时优先原样 ZIP，解压后各份可独立打开。</p></div><div><h3>整套必须小于 20 MiB</h3><p>假设要求一个包、必须含四份且能保留目录，三种 ZIP 中只有共享图片的 19.30 MiB 满足条件。先检查图片路径，再交付。</p></div><div><h3>只收一个包，又要拆出单页</h3><p>若同时要求小于 20 MiB、四份都在且每页独立，当前三种 ZIP 都不满足。应先协商放宽限制或允许分发多个包。</p></div></div>
+ <p class="note">20 MiB 是选型练习的假设上限。实际交付时按对方的计量口径和接收方式重新判断。</p><a class="up" href="#cover">回到结论 ↑</a></section><footer id="sources"><h2>材料与口径</h2><p>选取四份含内嵌 JPEG 的本机研究报告。样本来自同一研究，前三份涉及相同作品，第四份是独立样本库。未修改原图、原报告或发布流程。</p>
+ <details><summary>查看四份来源与复核方式</summary><div class="reveal"><p>01　111项界面反馈复盘.html　·　1,203,062 字节，8 处图片引用</p><p>02　111项选择与设计偏好.html　·　3,890,841 字节，18 处图片引用</p><p>03　第二轮反馈复盘-17项选择.html　·　1,773,896 字节，7 处图片引用</p><p>04　96件视觉样本与来源.html　·　24,200,621 字节，96 处图片引用</p><p>Python 标准库 ZIP，DEFLATE 等级 6，zlib 1.2.12。图片按解码后的原始文件字节计算 SHA-256，完全相同才复用。压缩时固定顺序和时间戳。少量差异来自相对路径与封装方式。</p><p>复核时用未舍入字节判断限额。前三份与全部四份存在包含关系，不应把三行当作三次独立抽样。实际收益还取决于图片占比与重复率。</p></div></details><div class="tail"><span>工程选型记录　 /　 只读实验</span><a href="#cover">回页首 ↑</a></div></footer></div></main><script>function enableReport(root){
+ const go=id=>{const n=root.querySelector('#'+id);if(!n)return;
+ if(root.closest('#trial')){
+  if(id==='cover')root.scrollTop=0;
+  else root.scrollTop+=n.getBoundingClientRect().top-root.getBoundingClientRect().top-18
+ }else n.scrollIntoView({block:'start'})
+ };
+ root.onclick=e=>{let a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.hash.slice(1))}};
+ return go
+}
+if(!document.getElementById('trial'))enableReport(document.getElementById('paper'));
+</script></body></html>

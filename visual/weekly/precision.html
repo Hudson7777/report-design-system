@@ -1,0 +1,364 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>GitHub 每周趋势 · 2026-W50</title><style>body{margin:0}#paper{--ink:#24262b;--muted:#555960;--brand:#065d54;--accent:#34383f;--line:#d8dadd;--pale:#f5f6f7;--track:#e2e4e7;--mono:ui-monospace,"SFMono-Regular",Menlo,monospace;--clear:14px;color:var(--ink);background:white;font:15px/1.74 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#paper *{box-sizing:border-box}
+#paper .sheet{width:min(92%,1280px);margin:auto}
+#paper :is(h1,h2,h3,h4,p){margin:0}
+#paper :is(h1,h2,h3,h4){line-height:1.4}
+#paper a{color:var(--accent);text-underline-offset:4px}
+#paper a:hover{text-decoration:underline;text-decoration-thickness:2px}
+#paper :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#paper :is(section,article,div,nav,footer){min-width:0;scroll-margin-top:var(--clear)}
+#paper :is(.mast,.mast>span,.studyHead,.practice,.practice label,.navKey,.route,.chapter h2,.links,.last,.caption){display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#paper :is(.mast,.studyHead,.practice,.last,.links,.caption){justify-content:space-between}
+#paper .mast{padding:16px 0;border-bottom:2px solid var(--ink);color:var(--muted);font-size:13px}
+#paper .mast>span:first-child{color:var(--ink);font-size:19px;font-weight:680;letter-spacing:-.035em}
+#paper .mark{color:var(--brand)}
+#paper .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(345px,32%);gap:6%;align-items:center;padding:24px 0 25px}
+#paper .hero h1{font-size:clamp(28px,2.75vw,39px);letter-spacing:-.04em;line-height:1.3;margin-bottom:10px;text-wrap:balance}
+#paper .hero p{line-height:1.8;font-size:16px;max-width:48em}
+#paper .study{border-left:1px solid var(--line);padding-left:24px}
+#paper .study h2{font-size:17px}
+#paper #done{color:var(--accent);font-size:14px;font-weight:600}
+#paper .progress{height:5px;margin:9px 0;background:var(--track)}
+#paper .progress div{height:100%;background:var(--accent);width:0}
+#paper .practice{font-size:14px;min-height:32px}
+#paper .practice label{cursor:pointer;gap:5px;font-size:13px;color:var(--muted);min-height:26px}
+#paper .practice input{margin:0;width:17px;height:17px;accent-color:var(--accent)}
+#paper .c0{--accent:#076354}#paper .c1{--accent:#324d96}#paper .c2{--accent:#9b3d1d}#paper .c3{--accent:#72436d}
+#paper #catalog{background:var(--pale);padding:15px 23px 3px;border-radius:13px}
+#paper .navKey{margin-bottom:15px;gap:18px;font-size:13px;color:var(--muted)}
+#paper .navKey b{font-size:18px;color:var(--ink)}
+#paper .navKey a{margin-left:auto;min-height:25px}
+#paper .rail{display:grid;align-items:start;grid-template-columns:146px repeat(5,minmax(0,1fr))}
+#paper .rail a{color:var(--accent);text-decoration:none}
+#paper .rail a:hover{text-decoration:underline}
+#paper .route{font-size:16px;font-weight:640;line-height:30px}
+#paper :is(.route,.chapter h2) i{width:30px;height:30px;display:inline-grid;place-items:center;background:var(--accent);color:white;border-radius:50%;font:650 16px var(--mono)}
+#paper .station{display:flex;flex-direction:column;align-items:center;position:relative;text-align:center;padding:0 3px;min-height:85px;line-height:1.46;overflow-wrap:anywhere}
+#paper .station:before{content:"";position:absolute;top:12px;height:5px;left:0;width:100%;background:var(--accent)}
+#paper .station:last-child:before{width:50%}
+#paper .station span{position:relative;display:grid;place-items:center;width:30px;height:30px;margin-bottom:5px;background:white;border:3px solid var(--accent);border-radius:50%;font:650 13px var(--mono)}
+#paper .station b{font-size:15px}#paper .station small{color:var(--ink);font-size:14px;max-width:100%}
+#paper .station:hover span,#paper .station:focus span{background:var(--accent);color:white}
+#paper .caption{font-size:13px;color:var(--muted);gap:5px 20px;padding:10px 0}
+#paper .chapter{margin:22px 0 42px}
+#paper .chapter h2{font-size:21px;color:var(--accent);padding-bottom:12px;border-bottom:2px solid var(--accent);letter-spacing:-.015em}
+#paper .chapter h2 small,#paper .chapter h2 a{font-size:13px;color:var(--muted);font-weight:480;letter-spacing:0}
+#paper .chapter h2 a{color:var(--accent);margin-left:auto;min-height:25px}
+#paper .repo{display:grid;grid-template-columns:22% 1fr 1fr;grid-template-rows:auto 1fr;column-gap:3.3%;row-gap:7px;padding:19px 0 15px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#paper .who{grid-row:span 2}
+#paper .topic,#paper .owner{font-size:13px;color:var(--muted)}
+#paper .topic span{color:var(--accent);font-weight:650}
+#paper .repo h3{font-size:20px;margin:4px 0 1px;font-weight:680;letter-spacing:-.02em}
+#paper .title{color:var(--accent);text-decoration:none}
+#paper .title:after{content:" ↗";color:var(--accent);font-size:14px;vertical-align:top;white-space:nowrap}
+#paper .measure{margin-top:8px;width:112px;max-width:100%;color:var(--accent)}
+#paper .measure b{font:560 13px/1.5 var(--mono)}
+#paper .rule{height:6px;background:var(--track);margin-top:4px;width:100%}
+#paper .rule div{height:100%;background:var(--accent)}
+
+#paper .repo h4{color:var(--accent);font-size:14px;font-weight:650;margin-bottom:5px}
+#paper .repo p{font-size:15px;line-height:1.76}
+#paper .end{grid-column:2/-1}
+#paper .links{font-size:13px;margin-top:3px}
+#paper .links a{display:inline-flex;align-items:center;min-height:26px}
+
+#paper .detail{font-size:15px;line-height:1.8}
+#paper summary{min-height:33px;font-size:14px;cursor:pointer;color:var(--accent);font-weight:600;padding:4px 0}
+#paper .detail[open]{padding:9px 15px 15px;background:var(--pale);border-left:3px solid var(--accent);margin:6px 0}
+#paper .detail dl{margin:5px 0 10px}
+#paper .detail dt{color:var(--accent);font-weight:600;margin-top:9px}
+#paper .detail dd{margin:0}
+
+#paper #sources{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:14px}
+#paper #sources h2{font-size:17px;color:var(--ink)}
+#paper #sources p{margin:7px 0 12px}
+#paper .last{border-top:1px solid var(--line);margin-top:20px;padding:15px 0 30px;font-size:13px}
+@media(max-width:1180px){
+#paper .sheet{width:94%}#paper #catalog{padding-inline:16px}#paper .rail{grid-template-columns:122px repeat(5,minmax(0,1fr))}
+#paper .station small{font-size:13px}#paper .hero{gap:3%}#paper .study{padding-left:15px}#paper .repo h3{font-size:19px}
+}
+@media(max-width:980px){
+#paper .hero{grid-template-columns:1fr;gap:15px}#paper .study{border-left:0;padding-left:0}
+#paper .rail{grid-template-columns:112px repeat(3,minmax(0,1fr))}#paper .route{grid-row:span 2}
+#paper .rail:last-child .route{grid-row:span 1}
+#paper .repo{grid-template-columns:25% 1fr 1fr;column-gap:2.5%}}
+@media(max-width:680px){#paper .rail{grid-template-columns:repeat(2,minmax(0,1fr))}#paper .rail .route{grid-row:auto;grid-column:1/-1;margin:9px 0}#paper .repo{display:block}#paper .repo>div+div{margin-top:12px}}
+@media print{#paper .sheet{width:100%}#paper .repo{break-inside:avoid}#paper .chapter h2{break-after:avoid}#paper .links a:last-child,#paper .practice label,#paper .chapter h2 a{display:none}#paper *{print-color-adjust:exact}}
+
+#paper{scroll-behavior:auto;overflow-anchor:none}
+#paper .mast{font-variant-numeric:tabular-nums}
+#paper .mast svg{flex-shrink:0}
+#paper .hero p,#paper .repo p{text-wrap:pretty}
+#paper .practice{gap:5px}
+#paper a,#paper button,#paper summary,#paper label{touch-action:manipulation}
+#paper .navKey{gap:6px 16px}
+#paper .navKey a.start{margin-left:0}
+#paper .reading{display:flex;align-items:center;gap:16px;margin-left:auto;font-weight:550;color:#303b3b}
+#paper .reading a{font-size:14px;margin:0;min-width:84px}
+#paper .leds{display:flex;align-items:center;gap:5px}
+#paper .leds i{display:grid;place-items:center;position:relative;border-radius:50%;width:15px;height:15px;background:white;border:1px solid #77847f}
+#paper .leds .checked{background:#344946;border-color:#344946}
+#paper .leds .checked:after{content:"";width:4px;height:7px;border:solid #fff;border-width:0 1.8px 1.8px 0;transform:translateY(-1px) rotate(42deg)}
+#paper .leds .here{border:2px solid #304c47;outline:1px solid #304c47;outline-offset:1px}
+#paper .leds .here:after{content:"";width:5px;height:5px;background:#304c47;border-radius:50%}
+#paper .leds :is(i:nth-child(4),i:nth-child(9),i:nth-child(12)){margin-right:6px}
+#paper .flags{display:inline-flex;gap:8px;align-items:center;margin-left:auto}
+#paper .links{gap:6px 24px}
+#paper .readState{color:var(--muted);font-size:13px}
+#paper .readButton{cursor:pointer;color:var(--accent);background:white;border:1px solid var(--line);border-radius:4px;font:550 13px/1.5 -apple-system,"PingFang SC",sans-serif;min-height:29px;padding:4px 10px}
+#paper .readButton:hover{border-color:var(--accent)}
+#paper .repo.isNext .readState{font-weight:650;color:var(--accent)}
+#paper .repo.isNext .readButton{background:var(--accent);color:white;border-color:var(--accent)}
+#paper .repo.isNext .topic:before{content:"";display:inline-block;width:6px;height:12px;background:var(--accent);margin-right:7px;vertical-align:-1px}
+#paper .repo.isRead .title{font-weight:480}
+#paper .repo.isRead .readState{color:var(--accent);font-weight:600}
+#paper .repo.isRead .readButton{border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+#paper .station.isRead b{font-weight:450}
+#paper .detail[open]>summary{margin-bottom:8px}
+#paper .detail dd{text-wrap:pretty}
+#paper .title{word-break:normal;overflow-wrap:anywhere}
+#paper #sources{padding-bottom:10px}
+@media(max-width:1100px){#paper .reading{gap:9px}#paper .navKey{gap:7px 10px}#paper .leds{gap:4px}#paper .leds i{width:14px;height:14px}}
+@media(max-width:920px){#paper .reading{margin:4px auto 6px 0}#paper #catalog .navKey{flex-wrap:wrap}#paper .links{gap:8px 12px}}
+@media print{#paper .readButton,#paper .leds,#paper .readState,#paper .reading{display:none!important}}
+
+
+#paper .mast{border-bottom:0;padding-bottom:12px}
+#paper .mast>span:last-child{font:500 13px var(--mono);letter-spacing:-.01em}
+#paper .hero{margin:0 0 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(355px,32%);gap:0;align-items:stretch;padding:0;border-radius:7px;overflow:hidden;border:1px solid #bac4c0;background:#f0f2ee}
+#paper .opening{padding:22px 28px;background:#172e30;color:#fbfdf9;display:flex;justify-content:center;flex-direction:column;box-shadow:inset 0 2px 5px #0001}
+#paper .hero h1{color:#f4fcf9;font-size:clamp(27px,2.36vw,36px);letter-spacing:-.025em;margin:0 0 11px}
+#paper .hero p{font-size:15px;line-height:1.72;color:#d2e4df;max-width:49em}
+#paper .study{border:0;display:grid;align-content:center;padding:13px 20px 15px;box-shadow:inset 0 2px 0 #fff9}
+#paper .studyHead{align-items:center}#paper .studyHead h2{font-size:16px}
+#paper #done{font:600 15px var(--mono)}
+#paper .progress{height:7px;margin-block:10px 7px;background:#cbd3ce}
+#paper .progress div{background:#344946}
+#paper .practice{min-height:35px}
+#paper .practice label{font-weight:550;color:#2b3938;background:linear-gradient(#fff,#edf0ed);padding:1px 6px;border:1px solid #adb6af;border-radius:5px;box-shadow:0 2px 0 #a2aea5}
+#paper .practice label:has(:checked){background:#d8e3dc;box-shadow:inset 0 2px 3px #21312c22}
+#paper .chapter{margin:19px 0 34px}
+#paper .chapter h2{border:0;padding:9px 14px 9px 11px;background:color-mix(in srgb,var(--accent) 7%,white);border-left:4px solid var(--accent);font-size:20px}
+#paper .chapter h2 i{font-size:15px;height:25px;width:25px;border-radius:3px}
+#paper .repo{grid-template-columns:minmax(0,21%) minmax(0,1fr) minmax(0,1.18fr) minmax(205px,20%);grid-template-rows:auto auto;gap:6px 2.2%;padding:17px 12px 14px;align-items:start;border-color:#cbd2d2}
+#paper .who{display:contents}
+#paper .who .topic,#paper .who h3,#paper .who .owner{grid-column:1;grid-row:1}
+#paper .who .topic{font-size:13px;align-self:start}
+#paper .who .topic span{font:600 13px var(--mono);margin-right:5px}
+#paper .who h3{margin-top:26px;font-size:18px;line-height:1.32}
+#paper .owner{font:13px/1.4 var(--mono);padding-top:2px}
+#paper .who .owner{grid-row:2}
+#paper .what{grid-column:2;grid-row:1}
+#paper .use{grid-column:3;grid-row:1}
+#paper .repo .use p{font-weight:490}
+#paper .what,#paper .use{padding-right:4px}
+#paper .repo h4{margin:0 0 4px;font-size:14px}
+#paper .repo p{font-size:15px;line-height:1.65}
+#paper .end{grid-column:2/-1;grid-row:2;display:block}
+#paper .end:has(.detail:not([open])){display:flex;align-items:baseline;gap:24px;flex-wrap:wrap}
+#paper .end .links{flex:1;margin-top:0}
+#paper .repo .measure{grid-column:4;grid-row:1;width:auto;align-self:start;position:relative;height:50px;padding-top:5px;margin-top:20px;margin-right:0}
+#paper .repo .rule{width:calc(100% - 112px);margin:5px 0 0;height:12px;border-radius:2px}
+#paper .repo .rule div{border-radius:2px}
+#paper .repo .measure b{position:absolute;left:calc((100% - 112px) * var(--fraction) + 8px);top:6px;white-space:nowrap;font:600 13px/20px Menlo,monospace;letter-spacing:-.04em}
+#paper .readButton{box-shadow:0 1px 0 #a9b6b2;border-color:#c7cdcb}
+#paper .isRead .readButton{box-shadow:none}
+#paper .detail[open]{margin:9px 0 14px;padding:13px 16px}
+#paper .detail[open] dl{display:grid;grid-template-columns:82px 1fr;row-gap:10px}
+#paper .detail[open] dt{margin:0}
+@media(max-width:1170px){#paper .repo{grid-template-columns:23% 1fr 1.1fr 184px;gap:5px 1.7%}#paper .repo h3{font-size:17px}#paper .opening{padding:19px 22px}#paper .caption{font-size:13px}}
+@media(max-width:990px){#paper .repo{grid-template-columns:26% 1fr 1fr}#paper .repo .measure{grid-column:1;grid-row:2;margin:27px 0 0}#paper .hero{grid-template-columns:1fr}}
+@media(max-width:680px){#paper .repo{display:block}#paper .who{display:block}#paper .who h3{margin-top:5px}#paper .repo .measure{margin-top:5px}#paper .detail[open] dl{display:block}}
+
+#paper .repo .measure b{background:#fff;padding:0 2px;left:calc((100% - 112px) * var(--fraction) + 6px)}
+#paper .repo .rule{background:transparent}
+@media(min-width:991px){
+ #paper .repo{grid-template-rows:auto auto auto 1fr auto;row-gap:0}
+ #paper .who .topic{grid-row:1}
+ #paper .who h3{grid-row:2;margin:4px 0 2px}
+ #paper .who .owner{grid-row:3;padding-top:0}
+ #paper .repo :is(.what,.use),#paper .repo .measure{grid-row:1/5}
+ #paper .repo .end{grid-row:5;margin-top:7px}
+}
+</style></head><body><main id="paper"><div class="sheet" id="weekly"><div class="mast"><span><svg class="mark" width="33" height="28" viewBox="0 0 36 30" aria-hidden="true"><path d="M2 26V4H15V26ZM20 26V4H33V15H20" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="27" cy="24" r="4" fill="currentColor"/></svg>GitHub 每周趋势</span><span><time datetime="2026-12-07">2026-12-07</time>　 /　2026-W50　 /　13 个仓库</span></div>
+<div class="hero"><div class="opening"><h1>把发布前的检查变成可复测的证据</h1><p>这周最贴近你的两项，一项把移动端提审拆成清单，一项要求 Agent 先证明回归用例能抓到问题。先练习给每个检查写明证据和结果，再去看编排多个 Agent 的工具。</p></div>
+<section class="study"><div class="studyHead"><h2>本周练习</h2><output id="done" aria-live="polite">0 / 30 分钟</output></div>
+<div class="progress"><div></div></div>
+<div class="practice"><a href="#repo-13">app-store-compliance　15 分钟 ↘</a><label><input type="checkbox" value="15" data-practice="13">完成</label></div>
+<div class="practice"><a href="#repo-8">superpowers　15 分钟 ↘</a><label><input type="checkbox" value="15" data-practice="8">完成</label></div></section></div><nav id="catalog" aria-label="按用途查找"><div class="navKey"><b>项目索引</b><span>数字对应原榜排名</span><a class="start" href="#group-1">跳到正文 ↓</a><div class="reading"><span id="readCount" role="status">已读 0 / 13</span><span class="leds" aria-hidden="true"><i data-led="6"></i><i data-led="7"></i><i data-led="8"></i><i data-led="13"></i><i data-led="1"></i><i data-led="9"></i><i data-led="10"></i><i data-led="11"></i><i data-led="12"></i><i data-led="3"></i><i data-led="4"></i><i data-led="5"></i><i data-led="2"></i></span><a id="resume" href="#repo-6">下一篇 06 ↓</a></div></div><div class="rail c0"><a class="route" href="#group-1"><i>A</i>工作相关</a><a class="station" href="#repo-6"><span>06</span><b>流程绘图</b><small>diagram-design</small></a><a class="station" href="#repo-7"><span>07</span><b>并行工作区</b><small>orca</small></a><a class="station" href="#repo-8"><span>08</span><b>测试先行</b><small>superpowers</small></a><a class="station" href="#repo-13"><span>13</span><b>提审检查</b><small>app-store-compliance</small></a></div><div class="rail c1"><a class="route" href="#group-2"><i>B</i>技术拓展</a><a class="station" href="#repo-1"><span>01</span><b>形式化证明</b><small>formal-math</small></a><a class="station" href="#repo-9"><span>09</span><b>界面原型</b><small>stitch-skills</small></a><a class="station" href="#repo-10"><span>10</span><b>团队权限</b><small>qm</small></a><a class="station" href="#repo-11"><span>11</span><b>插件规范</b><small>plugins</small></a><a class="station" href="#repo-12"><span>12</span><b>流式界面</b><small>openui</small></a></div><div class="rail c2"><a class="route" href="#group-3"><i>C</i>实用工具</a><a class="station" href="#repo-3"><span>03</span><b>设计规范</b><small>awesome-design-md</small></a><a class="station" href="#repo-4"><span>04</span><b>近月调研</b><small>last30days-skill</small></a><a class="station" href="#repo-5"><span>05</span><b>视频剪辑</b><small>autoclip</small></a></div><div class="rail c3"><a class="route" href="#group-4"><i>D</i>其他</a><a class="station" href="#repo-2"><span>02</span><b>模型研究</b><small>heretic</small></a></div></nav><div class="caption"><span>周增 Stars　/　横条从 0 起，最长为 +14,537</span><a href="#sources">镜像快照　2026-12-06 15:26 北京时间 ↘</a></div><section class="chapter c0" id="group-1"><h2><i>A</i>与工作紧密相关<small>4 项</small><a href="#catalog">回目录 ↑</a></h2><div class="grid"><article class="repo" id="repo-6" data-repo="cathrynlavery/diagram-design" data-key="6">
+ <div class="who"><div class="topic"><span>原榜 06</span>　流程绘图</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/cathrynlavery/diagram-design">diagram-design</a></h3><div class="owner">cathrynlavery</div>
+ <div class="measure" style="--val:33.129256%;--fraction:0.33129256"><b>+4,816 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>把文字描述变成内嵌 SVG 的独立 HTML 图，可表达时序、流程和系统结构。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>写回归说明时，可以把触发动作、环境切换、预期反馈和证据位置放进一张时序图。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/cathrynlavery/diagram-design/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="diagram-design 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-7" data-repo="stablyai/orca" data-key="7">
+ <div class="who"><div class="topic"><span>原榜 07</span>　并行工作区</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/stablyai/orca">orca</a></h3><div class="owner">stablyai</div>
+ <div class="measure" style="--val:100.000000%;--fraction:1.00000000"><b>+14,537 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>在桌面和远端管理 Codex、Claude Code 等编码 Agent，让多个任务在各自工作区运行并汇报。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>如果几批回归需要并行，可以先借鉴它的任务分发、工作区隔离和人工接管，再决定是否更换工具。</p></div>
+ <div class="end"><details class="detail">
+          <summary>展开 15 分钟练习</summary>
+          <dl>
+            <dt>技术要点</dt><dd>并行任务可以各自收集证据。遇到共享账号、设备或合并入口时，需要明确资源归属和人工接管条件。</dd>
+            <dt>怎么练</dt><dd>对照 README 的 Orchestrate Agents 小节，给一组虚拟任务写分工。让 Web 和 Android 回归互相独立，把依赖同一设备的两项排成先后。</dd>
+            <dt>验收结果</dt><dd>每项任务都有一个执行入口、一份证据和一个停止条件，共享设备的两项没有重叠时段。</dd>
+          </dl>
+          <a target="_blank" rel="noopener noreferrer" href="https://github.com/stablyai/orca/blob/main/README.md#orchestrate-agents">Orca 项目说明</a>
+        </details><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/stablyai/orca/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="orca 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-8" data-repo="obra/superpowers" data-key="8">
+ <div class="who"><div class="topic"><span>原榜 08</span>　测试先行</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/obra/superpowers">superpowers</a></h3><div class="owner">obra</div>
+ <div class="measure" style="--val:40.737429%;--fraction:0.40737429"><b>+5,922 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>把需求约定、拆任务、先写测试、复核和交付整理成编码 Agent 可执行的 Skills。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>让 Agent 修缺陷前先保留一条按预期失败的回归用例，修完用同一个入口复跑。</p></div>
+ <div class="end"><details class="detail">
+          <summary>展开 15 分钟练习</summary>
+          <dl>
+            <dt>技术要点</dt><dd>先观察现有实现是否因目标缺陷而失败，再用最小改动让同一用例通过。失败原因也要检查，避免把环境错误当成缺陷证据。</dd>
+            <dt>怎么练</dt><dd>写一个只对空白输入有缺陷的合成校验函数，用标准库写一条断言，先跑出预期错误，再修一行并重跑。</dd>
+            <dt>验收结果</dt><dd>保留修复前后两条终端结果，测试入口和输入一致，失败指向空白输入。</dd>
+          </dl>
+          <a target="_blank" rel="noopener noreferrer" href="https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md">Superpowers 测试驱动 Skill</a>
+        </details><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/obra/superpowers/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="superpowers 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-13" data-repo="mjmirza/app-store-compliance" data-key="13">
+ <div class="who"><div class="topic"><span>原榜 13</span>　提审检查</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/mjmirza/app-store-compliance">app-store-compliance</a></h3><div class="owner">mjmirza</div>
+ <div class="measure" style="--val:20.692027%;--fraction:0.20692027"><b>+3,008 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>把 iOS 和 Android 常见提审问题整理成清单，并提供能扫描部分项目配置的提交前检查工具。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>做 Android 发布回归时，可以把登录可用、隐私入口可达等检查绑定到实机记录或审核材料。</p></div>
+ <div class="end"><details class="detail">
+          <summary>展开 15 分钟练习</summary>
+          <dl>
+            <dt>技术要点</dt><dd>发布检查可以同时记录静态配置、实际运行行为和需要人工确认的审核材料。给每条结论注明证据来源，后续才容易复验。</dd>
+            <dt>怎么练</dt><dd>用一个虚构的带登录 Android 应用读提审清单。分别给审核账号、应用内隐私入口、数据披露一致性写检查方法和证据位置。</dd>
+            <dt>验收结果</dt><dd>得到三行可执行的检查，分别能找到登录记录、页面证据和申报对照项，缺证的地方标为待验证。</dd>
+          </dl>
+          <a target="_blank" rel="noopener noreferrer" href="https://github.com/mjmirza/app-store-compliance/blob/main/docs/PRE-SUBMISSION-CHECKLIST.md">提审检查清单</a>
+        </details><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/mjmirza/app-store-compliance/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="app-store-compliance 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article></div></section><section class="chapter c1" id="group-2"><h2><i>B</i>其他计算机相关<small>5 项</small><a href="#catalog">回目录 ↑</a></h2><div class="grid"><article class="repo" id="repo-1" data-repo="anthropics/formal-math" data-key="1">
+ <div class="who"><div class="topic"><span>原榜 01</span>　形式化证明</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/anthropics/formal-math">formal-math</a></h3><div class="owner">anthropics</div>
+ <div class="measure" style="--val:5.943455%;--fraction:0.05943455"><b>+864 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>公开一批用 Lean 4 表达的数学命题和机器可检查的证明，按研究主题拆成独立项目。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>想理解形式化验证时，可以从算法复杂度案例看清待证命题、计算模型和证明各放在哪里。</p></div>
+ <div class="end"><details class="detail">
+          <summary>展开 20 分钟练习</summary>
+          <dl>
+            <dt>技术要点</dt><dd>3SUM 案例把需要读者确认的主张集中在 EndStatement.lean，证明在单独的库中。先检查命题和假设是否表达了你要问的问题，再检查证明。</dd>
+            <dt>怎么练</dt><dd>读 3SUM 项目的 README，顺着链接打开 EndStatement.lean。找到 3SUM 的命题、它采用的 word RAM 计算模型，再找出 README 明确未覆盖的一类结论。</dd>
+            <dt>验收结果</dt><dd>写下三行笔记，分别说明它证明什么、依赖什么模型，以及具体哪条结论超出当前范围。</dd>
+          </dl>
+          <a target="_blank" rel="noopener noreferrer" href="https://github.com/anthropics/formal-math/blob/main/3sum-apsp/README.md">3SUM 形式化项目说明</a>
+        </details><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/anthropics/formal-math/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="formal-math 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-9" data-repo="google-labs-code/stitch-skills" data-key="9">
+ <div class="who"><div class="topic"><span>原榜 09</span>　界面原型</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/google-labs-code/stitch-skills">stitch-skills</a></h3><div class="owner">google-labs-code</div>
+ <div class="measure" style="--val:20.155465%;--fraction:0.20155465"><b>+2,930 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>把界面设计、迭代和交付步骤封装成 Agent Skills，调用 Google Stitch 的 MCP 服务。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>做新界面原型时，可参考它怎样把设计约束、页面清单和构建步骤拆成可复用的任务。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/google-labs-code/stitch-skills/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="stitch-skills 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-10" data-repo="yc-software/qm" data-key="10">
+ <div class="who"><div class="topic"><span>原榜 10</span>　团队权限</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/yc-software/qm">qm</a></h3><div class="owner">yc-software</div>
+ <div class="measure" style="--val:3.645869%;--fraction:0.03645869"><b>+530 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>让团队在 Slack 和网页使用同一个 Agent 系统，并给个人和频道分配各自的工作空间与权限。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>要设计多人共用的 Agent 时，可以借鉴它如何区分个人上下文、群组上下文和共享任务。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/yc-software/qm/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="qm 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-11" data-repo="cursor/plugins" data-key="11">
+ <div class="who"><div class="topic"><span>原榜 11</span>　插件规范</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/cursor/plugins">plugins</a></h3><div class="owner">cursor</div>
+ <div class="measure" style="--val:11.886909%;--fraction:0.11886909"><b>+1,728 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>公开 Cursor 官方插件和清单规范，每个插件单独组织文件和入口。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>整理自己的工程工具时，可以比较学习、复核和文档插件的目录与声明方式。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/cursor/plugins/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="plugins 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-12" data-repo="thesysdev/openui" data-key="12">
+ <div class="who"><div class="topic"><span>原榜 12</span>　流式界面</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/thesysdev/openui">openui</a></h3><div class="owner">thesysdev</div>
+ <div class="measure" style="--val:14.521566%;--fraction:0.14521566"><b>+2,111 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>让模型输出可流式解析的组件描述，并用 React、Vue 等运行时逐步渲染卡片、表单或表格。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>做 Agent 交互回归时，可以参考它为半截输出、组件顺序和最终布局分别写断言。</p></div>
+ <div class="end"><details class="detail">
+          <summary>展开 15 分钟练习</summary>
+          <dl>
+            <dt>技术要点</dt><dd>模型输出结构化组件描述，渲染端按组件定义解释它。每次只收到一部分输出时，界面仍需要有可测试的中间状态。</dd>
+            <dt>怎么练</dt><dd>读项目 README 的流式渲染说明，再看官方演示。用虚构回归报告写两个输入序列，一个按顺序发完状态卡和表格，一个停在表格中间。</dd>
+            <dt>验收结果</dt><dd>为两个序列各写一条明确的界面断言，比如完整输入显示两部分，中断输入保留已完成的状态卡且不显示成功。</dd>
+          </dl>
+          <a target="_blank" rel="noopener noreferrer" href="https://www.openui.com/demo/openui-vs-json">OpenUI 官方演示</a>
+        </details><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/thesysdev/openui/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="openui 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article></div></section><section class="chapter c2" id="group-3"><h2><i>C</i>可能对工作或私人生活有帮助<small>3 项</small><a href="#catalog">回目录 ↑</a></h2><div class="grid"><article class="repo" id="repo-3" data-repo="VoltAgent/awesome-design-md" data-key="3">
+ <div class="who"><div class="topic"><span>原榜 03</span>　设计规范</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/VoltAgent/awesome-design-md">awesome-design-md</a></h3><div class="owner">VoltAgent</div>
+ <div class="measure" style="--val:31.815368%;--fraction:0.31815368"><b>+4,625 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>把公开设计系统的字体、颜色、组件和布局规则整理成供 Agent 读取的 DESIGN.md 示例。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>做个人工具或报告时，可以借它的文档结构写自己的视觉规则，让后续页面更一致。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/VoltAgent/awesome-design-md/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="awesome-design-md 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-4" data-repo="mvanhorn/last30days-skill" data-key="4">
+ <div class="who"><div class="topic"><span>原榜 04</span>　近月调研</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a></h3><div class="owner">mvanhorn</div>
+ <div class="measure" style="--val:30.439568%;--fraction:0.30439568"><b>+4,425 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>从 GitHub、Hacker News、Reddit 等来源收集近 30 天的讨论，再合成简报。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>选开源依赖时，可以用它收集近期迁移反馈和问题线索，再去官方发布记录核对。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/mvanhorn/last30days-skill/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="last30days-skill 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article><article class="repo" id="repo-5" data-repo="zhouxiaoka/autoclip" data-key="5">
+ <div class="who"><div class="topic"><span>原榜 05</span>　视频剪辑</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/zhouxiaoka/autoclip">autoclip</a></h3><div class="owner">zhouxiaoka</div>
+ <div class="measure" style="--val:30.804155%;--fraction:0.30804155"><b>+4,478 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>把长视频或直播回放切成短片，并生成字幕、封面和适合发布的画幅。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>整理公开演示录屏时，可以让它先找候选片段，再手工确认是否保留了完整操作上下文。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/zhouxiaoka/autoclip/blob/main/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="autoclip 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article></div></section><section class="chapter c3" id="group-4"><h2><i>D</i>其他<small>1 项</small><a href="#catalog">回目录 ↑</a></h2><div class="grid"><article class="repo" id="repo-2" data-repo="p-e-w/heretic" data-key="2">
+ <div class="who"><div class="topic"><span>原榜 02</span>　模型研究</div>
+ <h3><a class="title" target="_blank" rel="noopener noreferrer" href="https://github.com/p-e-w/heretic">heretic</a></h3><div class="owner">p-e-w</div>
+ <div class="measure" style="--val:14.844879%;--fraction:0.14844879"><b>+2,158 Stars</b><div class="rule" aria-hidden="true"><div style="width:var(--val)"></div></div></div></div>
+ <div class="what"><h4>做什么</h4><p>榜单将其描述为修改现有语言模型输出行为的工具。项目页面已标记归档。</p></div>
+ <div class="use"><h4>你能用在哪</h4><p>与手头的应用回归和发布检查关联较弱，适合关注模型行为变化的读者做历史参考。</p></div>
+ <div class="end"><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/p-e-w/heretic/blob/master/README.md">项目资料 ↗</a><span class="flags"><span class="readState">未读</span><button type="button" class="readButton" aria-label="heretic 标为已读">标为已读</button></span><a href="#catalog">回目录 ↑</a></div></div></article></div></section><footer id="sources"><h2>数据来源</h2>
+      <p>官方周榜此次通过网页抓取和直连均未能读取。本期 13 项来自同一份镜像快照，采集时间比本期生成约早 18 小时。仓库用途另据项目公开资料核对。 “周增 Stars”沿用来源的滚动周榜口径，原榜位保持来源顺序。</p>
+      <p><a target="_blank" rel="noopener noreferrer" href="https://github.com/trending?since=weekly">GitHub 官方周榜</a> · <a target="_blank" rel="noopener noreferrer" href="https://githubtrending.today/weekly/">GitHub Trending Today 周榜镜像</a></p>
+    <div class="last"><span>GitHub 每周趋势　 ·　 2026-W50</span><a href="#weekly">回页首 ↑</a></div></footer></div></main><script>function weeklyReader(host){
+ const one=sel=>host.querySelector(sel),many=sel=>Array.from(host.querySelectorAll(sel));
+ const repos=many('.repo'),leds=many('[data-led]'),practice=many('[data-practice]'),stations=many('.station'),progress=new Set();
+ function progressUI(){
+  const target=repos.find(el=>!progress.has(el.dataset.key)),n=progress.size;
+  repos.forEach((el,i)=>{
+   const checked=progress.has(el.dataset.key),here=target===el,btn=el.querySelector('.readButton');
+   el.classList.toggle('isRead',checked);el.classList.toggle('isNext',here);
+   leds[i].classList.toggle('checked',checked);leds[i].classList.toggle('here',here);
+   stations[i].classList.toggle('isRead',checked);
+   el.querySelector('.readState').textContent=checked?'✓ 已读':here?'未读 · 下一篇':'未读';
+   btn.textContent=checked?'改为未读':'标为已读';btn.setAttribute('aria-label',el.dataset.repo+'　'+btn.textContent)
+  });
+  one('#readCount').textContent='已读 '+n+' / '+repos.length;
+  const next=one('#resume');
+  next.textContent=target?'下一篇 '+target.dataset.key.padStart(2,'0')+' ↓':'已读完 · 回页首 ↑';
+  next.href=target?'#'+target.id:'#weekly';
+ }
+ function planUI(){
+  const n=practice.reduce((v,c)=>v+(c.checked?Number(c.value):0),0);
+  one('#done').textContent=n+' / 30 分钟';one('.progress div').style.width=n/30*100+'%';
+ }
+ function anchor(id){
+  const point=one('#'+id);if(!point)return;
+  if(host.closest('#trial')){
+   if(id==='weekly')host.scrollTop=0;else host.scrollTop+=point.getBoundingClientRect().top-host.getBoundingClientRect().top-15
+  }else point.scrollIntoView({block:'start'});
+ }
+ function toggleDetails(){
+  many('details').forEach(d=>{d.querySelector('summary').textContent=d.dataset.initial.replace('展开',d.open?'收起':'展开')})
+ }
+ many('details').forEach(d=>{d.dataset.initial=d.querySelector('summary').textContent;d.ontoggle=toggleDetails});
+ host.onclick=ev=>{
+  const btn=ev.target.closest('button.readButton');
+  if(btn){const k=btn.closest('.repo').dataset.key;progress.has(k)?progress.delete(k):progress.add(k);progressUI();return}
+  const a=ev.target.closest('a[href^="#"]');if(!a)return;
+  const id=a.hash.slice(1),dest=one('#'+id);if(!dest)return;
+  ev.preventDefault();if(a.closest('.practice'))dest.querySelector('details').open=true;
+  anchor(id);
+  if(ev.detail===0){dest.setAttribute('tabindex','-1');dest.focus({preventScroll:true})}
+ };
+ practice.forEach(c=>c.onchange=planUI);
+ let printClosed=[];
+ if(!host.closest('#trial')){
+   window.addEventListener('beforeprint',()=>{printClosed=many('details:not([open])');printClosed.forEach(d=>d.open=true)});
+   window.addEventListener('afterprint',()=>{printClosed.forEach(d=>d.open=false);printClosed=[]});
+ }
+ function snap(){return {seen:[...progress],checks:practice.map(c=>c.checked),open:many('details').map(d=>d.open)}}
+ function restore(s){
+  progress.clear();(s?.seen||[]).forEach(k=>progress.add(k));practice.forEach((c,i)=>c.checked=!!s?.checks?.[i]);
+  many('details').forEach((d,i)=>d.open=!!s?.open?.[i]);progressUI();planUI();toggleDetails()
+ }
+ restore(null);return {snap,restore,anchor};
+}
+if(!document.getElementById('trial'))weeklyReader(document.getElementById('paper'));
+</script></body></html>
